@@ -43,3 +43,11 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Release signing secrets & packaging outputs
+/android/key.properties
+*.jks
+*.keystore
+*.pfx
+/windows/packaging/output/
+/windows/packaging/inno/vc_redist.x64.exe

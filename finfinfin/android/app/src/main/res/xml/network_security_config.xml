@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FinFinFin encrypts and authenticates LAN sync payloads at the application layer
+  (HMAC-SHA256-CTR + Encrypt-then-MAC). Cleartext HTTP is permitted so peers can
+  exchange encrypted frames over private home/office Wi-Fi without requiring a CA cert.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
